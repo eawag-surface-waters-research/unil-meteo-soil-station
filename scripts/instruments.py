@@ -44,7 +44,7 @@ class Meteostation(GenericInstrument):
     def read_data(self, file):
         self.log.info("Reading data from {}".format(file), 1)
         try:
-            df = pd.read_csv(file, header=None)
+            df = pd.read_csv(file, header=None, low_memory=False)
             df.columns = ["time", "Record", "AirTC", "TMin", "TMax", "RH", "BP", "VP", "Slrw", "Slrm", "Rain", "PrecEC", "WS", "WindGust", "WindDir", "Strikes", "StrikesDist"]
             df["time"] = df["time"].apply(
                 lambda x: datetime.timestamp(datetime.strptime(x, '%Y-%m-%d %H:%M:%S').replace(tzinfo=timezone.utc)))
@@ -95,7 +95,7 @@ class Soil(GenericInstrument):
     def read_data(self, file):
         self.log.info("Reading data from {}".format(file), 1)
         try:
-            df = pd.read_csv(file, header=None)
+            df = pd.read_csv(file, header=None, low_memory=False)
             df.columns = ["time", "RECORD", "SMTA15M", "SMTA15T", "SMTB15M", "SMTB15T", "SMTA30M", "SMTA30T", "SMTB30M", "SMTB30T", "SMTA60M", "SMTA60T", "SMTB60M", "SMTB60T", "SWPA15P", "SWPA15T", "SWPB15P", "SWPB15T", "SWPA30P", "SWPA30T", "SWPB30P", "SWPB30T", "SWPA60P", "SWPA60T", "SWPB60P", "SWPB60T"]
             df["time"] = df["time"].apply(
                 lambda x: datetime.timestamp(datetime.strptime(x, '%Y-%m-%d %H:%M:%S').replace(tzinfo=timezone.utc)))

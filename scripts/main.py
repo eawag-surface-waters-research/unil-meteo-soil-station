@@ -44,7 +44,6 @@ def main(server=False, logs=False, remove_api_data=False):
     log.begin_stage("Processing data to L1")
     for file in files:
         if "_Meteo_" in file:
-            continue
             sensor = Meteostation(log=log)
             if sensor.read_data(file):
                 sensor.quality_assurance(file_path="notes/quality_assurance.json")
