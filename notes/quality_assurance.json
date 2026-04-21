@@ -1,0 +1,14 @@
+{
+  "time": {"simple": {"numeric": "True", "bounds": [1514764800, "now"]}, "advanced": {}},
+  "Batt": {"simple": {"numeric": "True", "bounds": [5, 15]}, "advanced": {}},
+  "Ptemp": {"simple": {"numeric": "True", "bounds": [-5, 50]}, "advanced": {}},
+  "AirTC": {"simple": {"numeric": "True", "bounds": [-20, 50]}, "advanced": {}},
+  "RH": {"simple": {"numeric": "True", "bounds": [0, 120]}, "advanced": {}},
+  "Slrw": {"simple": {"numeric": "True", "bounds": [0, 1200]}, "advanced": {}},
+  "Slrm": {"simple": {"numeric": "True", "bounds": [0, 1]}, "advanced": {}},
+  "WS": {"simple": {"numeric": "True", "bounds": [0, 30]}, "advanced": {}},
+  "WindDir": {"simple": {"numeric": "True", "bounds": [0, 360]}, "advanced": {}},
+  "Rain": {"simple": {"numeric": "True", "bounds": [0, 200]}, "advanced": {}},
+  "BP": {"simple": {"numeric": "True", "bounds": [800, 1200]}, "advanced": {}},
+  "WindGust": {"simple": {"numeric": "True", "bounds": [0, 30]}, "advanced": {}}
+}
