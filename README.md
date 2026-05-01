@@ -1,5 +1,11 @@
 # UNIL Meteostation & Soil Monitoring
 
+Datasets available here:
+
+Meteostation: https://www.datalakes-eawag.ch/datadetail/1437
+
+Soil Monitoring: https://www.datalakes-eawag.ch/datadetail/1439
+
 ## Code
 
 [![License: MIT][mit-by-shield]][mit-by]
@@ -8,7 +14,7 @@
 
 - Clone the repository to your local machine using the command: 
 
- `git clone https://github.com/LeXPLORE-Platform/Meteostation.git`
+ `git clone https://github.com/eawag-surface-waters-research/unil-meteo-soil-station.git`
  
  Note that the repository will be copied to your current working directory.
 
